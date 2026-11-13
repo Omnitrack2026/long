@@ -1,0 +1,8 @@
+{
+  "name": "Sổ Đơn Hàng — Quản Trị Vận Hành",
+  "description": "Ứng dụng quản lý đơn hàng dành cho Admin: theo dõi đối tác, chi tiết mã hàng, trạng thái thanh toán, hồ sơ chứng từ, deadline từng hạng mục, báo cáo trễ hạn và Dashboard điều hành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
